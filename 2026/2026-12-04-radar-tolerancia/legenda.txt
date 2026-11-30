@@ -1,0 +1,9 @@
+A tal tolerância de 10% do radar não existe. O que existe é um desconto pela margem de erro do aparelho: 7 km/h quando a velocidade medida vai até 107 km/h, e 7% acima disso.
+
+Na notificação você vai encontrar duas velocidades: a medida, que o radar registrou, e a considerada, que já tem o desconto aplicado. É a considerada que define se houve infração e qual é a gravidade, que vai de média até gravíssima com suspensão do direito de dirigir.
+
+Vale lembrar: essa margem existe porque nenhum aparelho é perfeito. Não é um limite extra.
+
+Salve para conferir da próxima vez que chegar uma notificação de radar.
+
+#direitodetransito #radar #excessodevelocidade #multadetransito #CNH
