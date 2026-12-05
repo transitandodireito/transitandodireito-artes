@@ -1,0 +1,4 @@
+1. Criar o gatilho PRAZOS no ManyChat antes de publicar. O calendário marca a linha como "depende do gatilho no ManyChat". Sem o gatilho, não publique este post como está: o slide 6 e a primeira linha da legenda pedem o comentário.
+2. Hospedar o material (material-conteudo.md, a diagramar ou converter em PDF) num link que não exija cadastro, e colar esse link no Direct 1 do material.txt.
+3. Slide 5: o desconto do sistema eletrônico é de 40% (paga 60%) e exige adesão ao sistema antes da notificação da autuação, com reconhecimento da infração. O slide só cita o desconto; o material completo traz as condições.
+4. Prazo de 30 dias para expedir a notificação da autuação (art. 281, § 1º, II): o CTB não diz o termo inicial no próprio dispositivo; o material fala em "da infração", como é a leitura corrente. [CONFERIR] se quiser outra redação.

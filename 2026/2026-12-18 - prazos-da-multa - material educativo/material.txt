@@ -1,0 +1,18 @@
+MATERIAL: Linha do tempo dos prazos da multa, da autuação ao Cetran (material-conteudo.md / material.pdf)
+PALAVRA: PRAZOS
+DATA DA ÚLTIMA CONFERÊNCIA NO CTB: 03/12/2026. Revisar se houver mudança nos arts. 257, 281, 281-A, 282, 284 a 290.
+
+RESPOSTA PÚBLICA (3 variações): "Enviei no seu direct." / "Mandei aí no direct." / "Está no seu direct."
+
+DIRECT 1: Oi, [nome]. Aqui está a linha do tempo dos prazos da multa que você pediu: [link]. Ela foi conferida no Código de Trânsito em 03/12/2026.
+
+DIRECT 2 (opcional, logo depois do 1, sem mensagens em dias seguintes): Se quiser entender outros temas de multa, CNH e Lei Seca, os posts fixados no perfil começam pelos mais pedidos.
+
+RESPOSTA PADRÃO para quem contar o próprio caso (ver 05-PLANEJAMENTO/manychat-fluxos.md): Obrigado pela mensagem. Por aqui eu compartilho conteúdo informativo sobre trânsito, e não consigo analisar casos pelo direct automático. Os prazos de cada etapa vêm escritos na notificação: vale guardar o documento e anotar as datas.
+
+NUNCA: oferta de análise, pedido de detalhes do caso, link de WhatsApp, agenda, preço.
+
+PENDÊNCIAS:
+[ ] gatilho PRAZOS criado no ManyChat e testado num post antigo
+[ ] PDF hospedado em link sem cadastro e colado no Direct 1
+[ ] data de revisão anotada (03/12/2026)

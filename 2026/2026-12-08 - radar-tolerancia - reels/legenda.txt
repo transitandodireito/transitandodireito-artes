@@ -1,0 +1,9 @@
+A tolerância de 10% do radar não existe. O desconto pela margem de erro do aparelho é de 7 km/h até 107 km/h medidos, e de 7% acima disso.
+
+A notificação traz a velocidade medida e a considerada, já com o desconto. É a considerada que define a infração e a gravidade.
+
+A margem existe porque nenhum aparelho é perfeito. Não é limite extra.
+
+Salve para conferir na próxima notificação de radar.
+
+#direitodetransito #radar #excessodevelocidade #multadetransito

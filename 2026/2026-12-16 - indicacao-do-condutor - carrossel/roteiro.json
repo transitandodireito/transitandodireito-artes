@@ -1,0 +1,87 @@
+{
+  "tema": "Não era eu dirigindo: indicação do condutor",
+  "pilar": "Multa e recursos",
+  "slides": [
+    {
+      "modelo": "capa",
+      "rotulo": "Indicação do condutor",
+      "titulo": "Não era você dirigindo? Veja como indicar o condutor",
+      "apoio": "O prazo é curto e o formulário tem regras."
+    },
+    {
+      "modelo": "conteudo",
+      "titulo": "O prazo para indicar",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Quando a autuação não identifica quem dirigia, o proprietário pode apresentar o condutor."
+        },
+        {
+          "tipo": "numero",
+          "texto": "30 dias"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Contados da notificação da autuação. A data limite vem escrita nela."
+        }
+      ]
+    },
+    {
+      "modelo": "conteudo",
+      "titulo": "O que a indicação precisa ter",
+      "blocos": [
+        {
+          "tipo": "lista",
+          "numerada": false,
+          "itens": [
+            "nome, CNH, identidade e CPF do condutor;",
+            "assinatura original do condutor e do proprietário;",
+            "preenchimento correto, sem rasura."
+          ]
+        },
+        {
+          "tipo": "texto",
+          "texto": "Outro documento pode substituir o formulário, desde que traga as mesmas informações."
+        }
+      ]
+    },
+    {
+      "modelo": "conteudo",
+      "titulo": "Se ninguém for indicado",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Passado o prazo, a infração fica com o principal condutor cadastrado ou, se não houver, com o proprietário."
+        },
+        {
+          "tipo": "caixa",
+          "rotulo": "Carro de empresa",
+          "texto": "Vem uma nova multa, de [[2 vezes]] o valor da original, além da primeira."
+        }
+      ]
+    },
+    {
+      "modelo": "conteudo",
+      "titulo": "Antes de assinar, confira",
+      "blocos": [
+        {
+          "tipo": "lista",
+          "numerada": true,
+          "itens": [
+            "Indique só quem dirigia de fato. Indicação falsa pode configurar crime.",
+            "Se o condutor indicado não tinha CNH, o proprietário também é autuado por ter entregado o carro.",
+            "Guarde o comprovante de entrega dentro do prazo."
+          ]
+        }
+      ],
+      "base_legal": "CTB, arts. 163 e 257, §§ 7º e 8º; Res. Contran 918/2022, arts. 4º a 7º."
+    },
+    {
+      "modelo": "fechamento",
+      "linhas": [
+        "Salve para ter o passo a passo quando a notificação chegar",
+        "Mande para quem divide o carro com a família"
+      ]
+    }
+  ]
+}

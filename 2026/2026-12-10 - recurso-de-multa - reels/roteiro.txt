@@ -1,0 +1,44 @@
+ROTEIRO DE REELS (cerca de 55 segundos)
+Estilo de edição: Yap (etapas aparecendo no topo)
+
+GANCHOS TESTADOS (use o 1; os outros são reserva)
+1. A sua defesa da multa foi negada? Ainda não acabou.  [QUEBRA DE MITO + BASE]
+2. Recorrer de multa tem até 3 etapas, e nenhuma exige pagar antes.  [NÚMERO + QUEBRA DE MITO + BASE]
+3. 30 dias: é o mínimo que a lei te dá em cada etapa do recurso.  [NÚMERO + BASE]
+
+ROTEIRO COM TEMPO E TELA
+
+[0 a 3 s, gancho]
+Fala: A sua defesa da multa foi negada? Ainda não acabou.
+Tela: Defesa negada. E agora?
+
+[3 a 18 s]
+Fala: Recorrer de multa tem até três etapas. A primeira é a defesa prévia, que vem com a notificação de autuação, antes de a multa ser aplicada. Prazo de pelo menos 30 dias.
+Tela: Etapa 1, defesa prévia
+
+[18 a 32 s]
+Fala: Negaram? Quando chegar a notificação da penalidade, cabe recurso à JARI, de novo com pelo menos 30 dias. E você não precisa pagar a multa pra recorrer.
+Tela: Etapa 2, JARI
+
+[32 a 45 s]
+Fala: A JARI manteve? Ainda cabe recurso à segunda instância, que para multas estaduais e municipais é o Cetran. Prazo de 30 dias da decisão.
+Tela: Etapa 3, Cetran
+
+[45 a 55 s, fechamento]
+Fala: O que mais derruba as pessoas não é falta de argumento, é prazo perdido. Guarda as notificações e salva esse vídeo.
+Tela: CTB, arts. 281-A, 285 e 288
+
+CUIDADO NA GRAVAÇÃO
+Não falar em "prazo contado do recebimento": a lei fala em expedição da notificação (defesa) e publicação ou notificação da decisão (segunda instância).
+
+PARA O TELEPROMPTER (só a fala)
+
+A sua defesa da multa foi negada? Ainda não acabou.
+
+Recorrer de multa tem até três etapas. A primeira é a defesa prévia, que vem com a notificação de autuação, antes de a multa ser aplicada. Prazo de pelo menos 30 dias.
+
+Negaram? Quando chegar a notificação da penalidade, cabe recurso à JARI, de novo com pelo menos 30 dias. E você não precisa pagar a multa pra recorrer.
+
+A JARI manteve? Ainda cabe recurso à segunda instância, que para multas estaduais e municipais é o Cetran. Prazo de 30 dias da decisão.
+
+O que mais derruba as pessoas não é falta de argumento, é prazo perdido. Guarda as notificações e salva esse vídeo.

@@ -1,0 +1,10 @@
+TEXTO DE TELA (0 a 3 s), escolhido:
+4 dados obrigatórios no auto de infração. A foto não está entre eles.
+
+RESERVA:
+Multa sem foto é nula? Pela lei, depende.
+
+VALIDADOR (precisa de 2 de 3: NÚMERO, QUEBRA DE MITO, BASE)
+1. "4 dados obrigatórios no auto de infração. A foto não está entre eles." NÚMERO (4) + QUEBRA DE MITO + BASE (CTB, art. 280). 3 de 3. ESCOLHIDO.
+2. "Multa sem foto é nula? Pela lei, depende." QUEBRA DE MITO + BASE (art. 280, § 2º). 2 de 3. RESERVA.
+3. "O agente anotou e não fotografou. A multa vale?" Só BASE. 1 de 3. Descartado.

@@ -1,0 +1,97 @@
+{
+  "tema": "Emprestei o carro para quem bebeu: eu respondo?",
+  "pilar": "Lei Seca",
+  "slides": [
+    {
+      "modelo": "capa",
+      "rotulo": "Lei Seca",
+      "titulo": "Emprestei o carro para quem bebeu: eu respondo?",
+      "apoio": "Responde, e a lei trata disso em duas frentes."
+    },
+    {
+      "modelo": "conteudo",
+      "titulo": "Quem dirigiu responde pela Lei Seca",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Quem bebeu e dirigiu responde pela própria conduta: multa de R$ 2.934,70 e 12 meses de suspensão."
+        },
+        {
+          "tipo": "caixa",
+          "rotulo": "E quem entregou a chave?",
+          "texto": "Também tem responsabilidade, como infração e, em alguns casos, como crime."
+        }
+      ]
+    },
+    {
+      "modelo": "conteudo",
+      "titulo": "A infração de quem entregou",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Confiar ou entregar o carro a quem não está em condições de dirigir com segurança é infração própria."
+        },
+        {
+          "tipo": "linhas",
+          "itens": [
+            {
+              "esq": "Natureza",
+              "dir": "gravíssima"
+            },
+            {
+              "esq": "Multa",
+              "dir": "R$ 293,47"
+            },
+            {
+              "esq": "Pontos",
+              "dir": "7",
+              "destaque": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelo": "conteudo",
+      "titulo": "E pode ser crime",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Entregar a direção a quem, por embriaguez, não tem condições de dirigir com segurança é crime."
+        },
+        {
+          "tipo": "caixa",
+          "rotulo": "Pena",
+          "texto": "Detenção de 6 meses a 1 ano, ou multa."
+        },
+        {
+          "tipo": "texto",
+          "texto": "Pela Súmula 575 do STJ, o crime existe mesmo sem acidente ou perigo concreto."
+        }
+      ]
+    },
+    {
+      "modelo": "conteudo",
+      "titulo": "Na prática",
+      "blocos": [
+        {
+          "tipo": "lista",
+          "numerada": true,
+          "itens": [
+            "Vale para o carro emprestado, a chave entregue na festa e o carro da empresa.",
+            "Na dúvida sobre as condições de quem vai dirigir, não entregue a chave.",
+            "Cada responsabilidade tem processo próprio, com direito de defesa."
+          ]
+        }
+      ],
+      "base_legal": "CTB, arts. 165, 166 e 310; STJ, Súmula 575."
+    },
+    {
+      "modelo": "fechamento",
+      "linhas": [
+        "Salve para lembrar antes de entregar a chave nas festas",
+        "Mande para quem costuma emprestar o carro"
+      ]
+    }
+  ]
+}

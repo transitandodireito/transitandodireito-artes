@@ -1,0 +1,10 @@
+TEXTO DE TELA (0 a 3 s), escolhido:
+3 situações cassam a sua CNH. Nenhuma delas é juntar pontos.
+
+RESERVA:
+Suspensa ou cassada? Uma delas faz você esperar 2 anos e refazer os exames.
+
+VALIDADOR (precisa de 2 de 3: NÚMERO, QUEBRA DE MITO, BASE)
+1. "3 situações cassam a sua CNH. Nenhuma delas é juntar pontos." NÚMERO (3) + QUEBRA DE MITO (pontos levam à suspensão) + BASE (CTB, art. 263). 3 de 3. ESCOLHIDO.
+2. "Suspensa ou cassada? Uma delas faz você esperar 2 anos e refazer os exames." NÚMERO (2 anos) + BASE (art. 263, § 2º) + QUEBRA DE MITO (parecem iguais). 3 de 3. RESERVA.
+3. "Dirigir suspenso vira cassação." BASE (art. 263, I) + QUEBRA DE MITO. 2 de 3. Descartado por ser mais fraco que os dois acima.

@@ -1,0 +1,10 @@
+TEXTO DE TELA (0 a 3 s), escolhido:
+R$ 2.934,70 e 12 meses sem dirigir. E pode ser só a parte administrativa.
+
+RESERVA:
+Na Lei Seca, a mesma abordagem pode abrir dois processos.
+
+VALIDADOR (precisa de 2 de 3: NÚMERO, QUEBRA DE MITO, BASE)
+1. "R$ 2.934,70 e 12 meses sem dirigir. E pode ser só a parte administrativa." NÚMERO + QUEBRA DE MITO (Lei Seca não é só multa) + BASE (arts. 165 e 306). 3 de 3. ESCOLHIDO.
+2. "Na Lei Seca, a mesma abordagem pode abrir dois processos." QUEBRA DE MITO + BASE (art. 256, § 1º). 2 de 3. RESERVA.
+3. "Recusou o bafômetro? A penalidade é a mesma." QUEBRA DE MITO + BASE (art. 165-A). 2 de 3. Descartado: o enquadramento "recusar para se livrar" fica perto de "como escapar da fiscalização".

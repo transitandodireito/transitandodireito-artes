@@ -1,0 +1,38 @@
+ROTEIRO DE REELS (cerca de 55 segundos)
+Estilo de edição: Tela Dividida (contas do radar no topo)
+
+GANCHOS TESTADOS (use o 1; os outros são reserva)
+1. O radar marcou 66 numa via de 60. Vem multa? Não vem.  [NÚMERO + QUEBRA DE MITO]
+2. A tolerância de 10% do radar não existe. A conta é outra.  [NÚMERO + QUEBRA DE MITO + BASE]
+3. 7 km/h: é esse o desconto que o radar te dá até 107 km/h.  [NÚMERO + BASE]
+
+ROTEIRO COM TEMPO E TELA
+
+[0 a 3 s, gancho]
+Fala: O radar marcou 66 numa via de 60. Vem multa? Não vem.
+Tela: 66 km/h numa via de 60
+
+[3 a 20 s]
+Fala: Todo radar tem margem de erro. Por isso, até 107 km/h medidos, a lei desconta 7 km/h. Acima disso, desconta 7%. Nada de 10%. Então 66 vira 59, abaixo do limite. Já 68 vira 61, e aí tem multa.
+Tela: 66 menos 7 = 59. 68 menos 7 = 61.
+
+[20 a 42 s]
+Fala: E o tamanho do excesso muda tudo. Até 20% acima do limite é média. De 20 a 50% é grave. Passou de 50%, é gravíssima, multa de R$ 880 e suspensão da CNH. Numa via de 60, isso acontece quando o radar marca 98 ou mais.
+Tela: média, grave, gravíssima com suspensão
+
+[42 a 55 s, fechamento]
+Fala: Ah, e essa margem existe por causa do aparelho, não é licença pra acelerar. Na notificação, confere a velocidade medida e a considerada. Salva pra não esquecer.
+Tela: CTB, art. 218. Resolução Contran 798/2020
+
+CUIDADO NA GRAVAÇÃO
+Falar "R$ 880" (R$ 880,41). O tom precisa deixar claro que a margem é do aparelho, nunca dica para acelerar.
+
+PARA O TELEPROMPTER (só a fala)
+
+O radar marcou 66 numa via de 60. Vem multa? Não vem.
+
+Todo radar tem margem de erro. Por isso, até 107 km/h medidos, a lei desconta 7 km/h. Acima disso, desconta 7%. Nada de 10%. Então 66 vira 59, abaixo do limite. Já 68 vira 61, e aí tem multa.
+
+E o tamanho do excesso muda tudo. Até 20% acima do limite é média. De 20 a 50% é grave. Passou de 50%, é gravíssima, multa de R$ 880 e suspensão da CNH. Numa via de 60, isso acontece quando o radar marca 98 ou mais.
+
+Ah, e essa margem existe por causa do aparelho, não é licença pra acelerar. Na notificação, confere a velocidade medida e a considerada. Salva pra não esquecer.

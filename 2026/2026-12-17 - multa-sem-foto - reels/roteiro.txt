@@ -1,0 +1,22 @@
+REELS 17/12/2026: Multa sem foto é nula?
+Duração alvo: 50 a 55 segundos. Estilo de edição sugerido: Yap (mito rápido, falando para a câmera).
+
+[0-3s GANCHO]
+Quatro dados são obrigatórios no auto de infração. E a foto não está entre eles.
+(texto de tela: 4 dados obrigatórios. A foto não está entre eles.)
+
+[3-15s REGRA]
+O Código de Trânsito aceita como prova a declaração do agente, o registro do radar ou de outro aparelho e outros meios regulamentados pelo Contran.
+Então, na multa aplicada pelo agente, a falta de foto, sozinha, não anula a autuação.
+
+[15-40s EXEMPLO]
+O que precisa estar no auto: o tipo da infração; o local, a data e a hora; a placa, a marca e a espécie do veículo; e a identificação do órgão e do agente ou do equipamento.
+Se o auto estiver inconsistente ou irregular, a lei manda arquivar.
+(mostrar uma notificação genérica, com dados borrados)
+
+[40-55s FECHAMENTO]
+Chegou a notificação? Confira cada um desses dados e anote o prazo da defesa prévia, que não pode ser menor que trinta dias.
+Salva esse vídeo pra conferir a próxima notificação.
+
+TELA FINAL
+Base legal: CTB, arts. 280, 281 e 281-A.

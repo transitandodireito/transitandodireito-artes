@@ -1,0 +1,102 @@
+{
+  "tema": "Multa sem foto é nula?",
+  "pilar": "Multa e recursos",
+  "slides": [
+    {
+      "modelo": "capa",
+      "rotulo": "Multa e recursos",
+      "titulo": "Multa sem foto é nula?",
+      "apoio": "A resposta depende de quem registrou a infração."
+    },
+    {
+      "modelo": "conteudo",
+      "titulo": "Como a infração pode ser comprovada",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "O Código de Trânsito aceita mais de um meio de prova:"
+        },
+        {
+          "tipo": "lista",
+          "numerada": false,
+          "itens": [
+            "a declaração do agente de trânsito;",
+            "aparelho eletrônico, como o radar;",
+            "equipamento audiovisual ou outro meio regulamentado pelo Contran."
+          ]
+        }
+      ]
+    },
+    {
+      "modelo": "conteudo",
+      "titulo": "Agente ou equipamento?",
+      "blocos": [
+        {
+          "tipo": "linhas",
+          "itens": [
+            {
+              "esq": "Agente de trânsito",
+              "dir": "declaração do agente"
+            },
+            {
+              "esq": "Radar ou câmera",
+              "dir": "registro do aparelho"
+            }
+          ]
+        },
+        {
+          "tipo": "texto",
+          "texto": "Nos dois casos, a prova está prevista em lei. A foto é um dos meios possíveis."
+        },
+        {
+          "tipo": "caixa",
+          "rotulo": "Resumo",
+          "texto": "Na autuação feita pelo agente, a falta de foto, [[sozinha]], não anula a multa."
+        }
+      ]
+    },
+    {
+      "modelo": "conteudo",
+      "titulo": "O que precisa constar no auto",
+      "blocos": [
+        {
+          "tipo": "lista",
+          "numerada": false,
+          "itens": [
+            "o tipo da infração;",
+            "local, data e hora;",
+            "placa, marca e espécie do veículo;",
+            "o órgão e o agente ou o equipamento que comprovou."
+          ]
+        },
+        {
+          "tipo": "texto",
+          "texto": "Auto considerado inconsistente ou irregular deve ser arquivado."
+        }
+      ]
+    },
+    {
+      "modelo": "conteudo",
+      "titulo": "Chegou a notificação? Confira",
+      "blocos": [
+        {
+          "tipo": "lista",
+          "numerada": true,
+          "itens": [
+            "Placa, local, data, hora e tipo da infração.",
+            "O prazo da defesa prévia, que não pode ser menor que 30 dias.",
+            "Achou erro? Aponte na defesa, dentro do prazo."
+          ]
+        }
+      ],
+      "base_legal": "CTB, arts. 280, 281 e 281-A."
+    },
+    {
+      "modelo": "fechamento",
+      "linhas": [
+        "Salve para conferir a próxima notificação que chegar",
+        "Mande para quem acha que toda multa sem foto cai"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "tema": "Suspensão e cassação são a mesma coisa?",
+  "pilar": "Pontos, suspensão e cassação da CNH",
+  "slides": [
+    {
+      "modelo": "capa",
+      "rotulo": "Suspensão x cassação",
+      "titulo": "Suspensão e cassação da CNH são a mesma coisa?",
+      "apoio": "Parecem iguais, mas mudam o tempo e o caminho de volta."
+    },
+    {
+      "modelo": "conteudo",
+      "titulo": "Suspensão: um afastamento com prazo",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Você fica um tempo sem poder dirigir, mas a CNH continua sendo sua."
+        },
+        {
+          "tipo": "linhas",
+          "itens": [
+            {
+              "esq": "Por pontos",
+              "dir": "6 meses a 1 ano"
+            },
+            {
+              "esq": "Infração que suspende sozinha",
+              "dir": "2 a 8 meses",
+              "sub": "ou o prazo fixado na própria infração"
+            },
+            {
+              "esq": "Reincidência em 12 meses",
+              "dir": "prazo maior",
+              "sub": "por pontos: 8 meses a 2 anos",
+              "destaque": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelo": "conteudo",
+      "titulo": "Cassação: a habilitação é cancelada",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "A lei prevê três situações:"
+        },
+        {
+          "tipo": "lista",
+          "numerada": true,
+          "itens": [
+            "Dirigir enquanto está com o direito de dirigir suspenso.",
+            "Repetir em 12 meses infrações como dirigir sob efeito de álcool ou racha.",
+            "Ser condenado por crime de trânsito."
+          ]
+        }
+      ]
+    },
+    {
+      "modelo": "conteudo",
+      "titulo": "Como cada uma termina",
+      "blocos": [
+        {
+          "tipo": "cards",
+          "itens": [
+            {
+              "rotulo": "Suspensão",
+              "grande": "Curso",
+              "sub": "cumpriu o prazo e fez a reciclagem, a CNH volta"
+            },
+            {
+              "rotulo": "Cassação",
+              "grande": "2 anos",
+              "sub": "depois disso, pede a reabilitação",
+              "destaque": true
+            }
+          ]
+        },
+        {
+          "tipo": "caixa",
+          "rotulo": "Na cassação",
+          "texto": "Para voltar, a pessoa refaz [[todos os exames]] da habilitação."
+        }
+      ]
+    },
+    {
+      "modelo": "conteudo",
+      "titulo": "Nas duas, existe processo antes",
+      "blocos": [
+        {
+          "tipo": "lista",
+          "numerada": true,
+          "itens": [
+            "A penalidade é aplicada em processo administrativo, com direito de defesa.",
+            "A notificação traz o prazo de cada etapa: guarde o documento e anote as datas.",
+            "Dirigir durante a suspensão leva à cassação. O prazo vale até o fim."
+          ]
+        }
+      ],
+      "base_legal": "CTB, arts. 261, 263 e 265."
+    },
+    {
+      "modelo": "fechamento",
+      "linhas": [
+        "Salve para lembrar a diferença quando o assunto aparecer",
+        "Mande para quem usa as duas palavras como se fossem iguais"
+      ]
+    }
+  ]
+}

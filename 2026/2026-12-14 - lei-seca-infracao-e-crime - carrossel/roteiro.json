@@ -1,0 +1,110 @@
+{
+  "tema": "Infração e crime: quando a Lei Seca vira processo criminal",
+  "pilar": "Lei Seca",
+  "slides": [
+    {
+      "modelo": "capa",
+      "rotulo": "Lei Seca",
+      "titulo": "Lei Seca: quando a multa vira processo criminal?",
+      "apoio": "São duas esferas, e uma não exclui a outra."
+    },
+    {
+      "modelo": "conteudo",
+      "titulo": "Infração: qualquer concentração",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Na esfera administrativa, qualquer concentração de álcool já caracteriza a infração."
+        },
+        {
+          "tipo": "cards",
+          "itens": [
+            {
+              "rotulo": "Multa",
+              "grande": "10x",
+              "sub": "R$ 2.934,70"
+            },
+            {
+              "rotulo": "Suspensão",
+              "grande": "12",
+              "sub": "meses sem dirigir",
+              "destaque": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelo": "conteudo",
+      "titulo": "Crime: capacidade alterada",
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Vira crime quando o álcool altera a capacidade de dirigir. Isso pode ser provado por:"
+        },
+        {
+          "tipo": "lista",
+          "numerada": false,
+          "itens": [
+            "teste de bafômetro ou de sangue no patamar que a lei fixa para o crime;",
+            "sinais de alteração, na forma do Contran;",
+            "vídeo, testemunha e outras provas."
+          ]
+        },
+        {
+          "tipo": "caixa",
+          "rotulo": "Pena",
+          "texto": "Detenção de 6 meses a 3 anos, multa e suspensão ou proibição de obter a habilitação."
+        }
+      ]
+    },
+    {
+      "modelo": "conteudo",
+      "titulo": "As duas podem correr juntas",
+      "blocos": [
+        {
+          "tipo": "linhas",
+          "itens": [
+            {
+              "esq": "Infração",
+              "dir": "órgão de trânsito"
+            },
+            {
+              "esq": "Crime",
+              "dir": "polícia e Justiça",
+              "destaque": true
+            }
+          ]
+        },
+        {
+          "tipo": "caixa",
+          "rotulo": "E a recusa ao bafômetro?",
+          "texto": "Tem as mesmas penalidades administrativas: multa de 10 vezes e 12 meses de suspensão. O crime ainda pode ser provado por outros meios."
+        }
+      ]
+    },
+    {
+      "modelo": "conteudo",
+      "titulo": "E se acontecer de novo em 12 meses?",
+      "blocos": [
+        {
+          "tipo": "lista",
+          "numerada": true,
+          "itens": [
+            "A multa administrativa é aplicada em dobro.",
+            "Para quem dirigiu sob efeito de álcool, a reincidência leva à cassação da CNH.",
+            "Cada processo tem direito de defesa, com os prazos na notificação."
+          ]
+        }
+      ],
+      "base_legal": "CTB, arts. 165, 165-A, 256, 263, 276, 277 e 306."
+    },
+    {
+      "modelo": "fechamento",
+      "linhas": [
+        "Salve para entender a diferença antes das festas",
+        "Mande para quem acha que Lei Seca é só multa"
+      ]
+    }
+  ]
+}

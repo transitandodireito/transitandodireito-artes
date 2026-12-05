@@ -1,0 +1,116 @@
+{
+  "tema": "Linha do tempo dos prazos: da autuação ao Cetran",
+  "pilar": "Multa e recursos",
+  "slides": [
+    {
+      "modelo": "capa",
+      "rotulo": "Prazos da multa",
+      "titulo": "Da autuação ao Cetran: os prazos da sua multa",
+      "apoio": "A linha do tempo para não perder nenhuma etapa."
+    },
+    {
+      "modelo": "conteudo",
+      "titulo": "1. Autuação e defesa prévia",
+      "blocos": [
+        {
+          "tipo": "linhas",
+          "itens": [
+            {
+              "esq": "Expedição da notificação de autuação",
+              "dir": "até 30 dias"
+            },
+            {
+              "esq": "Defesa prévia",
+              "dir": "mín. 30 dias",
+              "sub": "contados da expedição da notificação"
+            },
+            {
+              "esq": "Indicação do condutor",
+              "dir": "30 dias",
+              "destaque": true
+            }
+          ]
+        },
+        {
+          "tipo": "texto",
+          "texto": "As datas exatas vêm escritas na notificação."
+        }
+      ]
+    },
+    {
+      "modelo": "conteudo",
+      "titulo": "2. Penalidade e recurso à Jari",
+      "blocos": [
+        {
+          "tipo": "linhas",
+          "itens": [
+            {
+              "esq": "Notificação da penalidade",
+              "dir": "até 180 dias",
+              "sub": "da infração, ou 360 dias se houve defesa prévia"
+            },
+            {
+              "esq": "Recurso à Jari",
+              "dir": "mín. 30 dias",
+              "destaque": true
+            },
+            {
+              "esq": "Julgamento pela Jari",
+              "dir": "até 24 meses"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelo": "conteudo",
+      "titulo": "3. Cetran e fim do processo",
+      "blocos": [
+        {
+          "tipo": "linhas",
+          "itens": [
+            {
+              "esq": "Recurso ao Cetran",
+              "dir": "30 dias",
+              "sub": "da notificação da decisão da Jari",
+              "destaque": true
+            },
+            {
+              "esq": "Julgamento pelo Cetran",
+              "dir": "até 24 meses"
+            }
+          ]
+        },
+        {
+          "tipo": "caixa",
+          "rotulo": "Enquanto o processo corre",
+          "texto": "Não há juros nem bloqueio de licenciamento por causa da multa."
+        }
+      ]
+    },
+    {
+      "modelo": "conteudo",
+      "titulo": "Pagar ou recorrer?",
+      "blocos": [
+        {
+          "tipo": "lista",
+          "numerada": true,
+          "itens": [
+            "Pagando até o vencimento, a multa sai por 80% do valor.",
+            "Pagar não impede de recorrer, salvo quem optou pelo desconto de 40% no sistema eletrônico.",
+            "O recurso não exige pagar a multa antes."
+          ]
+        }
+      ],
+      "base_legal": "CTB, arts. 257, 281, 281-A, 282, 284, 285, 286, 288 e 289."
+    },
+    {
+      "modelo": "material",
+      "palavra": "PRAZOS",
+      "promessa": "a linha do tempo completa",
+      "linhas": [
+        "Salve para ter os prazos à mão"
+      ]
+    }
+  ]
+}
